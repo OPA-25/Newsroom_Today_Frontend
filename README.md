@@ -20,3 +20,4 @@
 * Role-based access control and content management
 
 Backend Repo: https://github.com/OPA-25/Newsroom_Today_Backend
+Demo Video: https://drive.google.com/file/d/1tCBphaapycqa3yObKOcsHQLpB2C6seF1/view?usp=sharing
